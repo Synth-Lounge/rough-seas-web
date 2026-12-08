@@ -1,0 +1,59 @@
+{
+	"_about": "Fishing (7 Dec 2026), all of it proposed. Read once at start by Fishing.cpp; edit it and restart, no compile. Every number the rules use is here. The fish themselves are in items.json: a fish's tier there sets the Fishing level it needs, (tier - 1) x 10. Times are in seconds. The regions are in the world's order (WorldIslandsData.h), tier 1 to 10; at is an ocean's label on map D, in km.",
+
+	"skill": { "cap": 100, "xpBase": 100, "xpGrowth": 1.06, "levelsPerTier": 10 },
+	"catchXp": { "base": 10, "perTier": 8, "rarity": [1, 1.5, 2.5, 5, 10] },
+	"luck": { "perLevelOver": 0.005, "maxLevelsOver": 50, "rodTier": 0.1, "rodRarity": 0.05, "baitTier": 0.05, "quality": 0.3 },
+
+	"active": {
+		"rarity": [64, 25, 9.4, 1.4, 0.2],
+		"xp": 1.0,
+		"biteMin": 3, "biteMax": 8, "baitBiteScale": 0.75,
+		"hookSeconds": 1.2,
+		"startTension": 0.4, "startLine": 0.15,
+		"bandLow": 0.45, "bandHigh": 0.8,
+		"tensionRise": 0.55, "tensionFall": 0.6,
+		"reel": 0.16, "reelInBand": 0.26, "slip": 0.03, "reelSlowPerTier": 0.03,
+		"slackSeconds": 1.5,
+		"runPull": 0.35, "runPullPerTier": 0.02, "trophyPull": 0.1,
+		"runMin": 0.7, "runMax": 1.3, "restMin": 1.4, "restMax": 2.8
+	},
+	"afk": {
+		"rarity": [82, 15, 3, 0, 0],
+		"maxRarity": "rare",
+		"xp": 0.4,
+		"secondsPerCatch": 45,
+		"maxMinutes": 60
+	},
+
+	"regions": [
+		{ "name": "The Lantern Shallows", "fish": [
+			{ "id": "sardine", "weight": 50 }, { "id": "mackerel", "weight": 40 }, { "id": "lanternfish", "weight": 2, "activeOnly": true } ] },
+		{ "name": "Kelpwood Reach", "fish": [
+			{ "id": "snapper", "weight": 35 }, { "id": "kelp-bass", "weight": 30 }, { "id": "mackerel", "weight": 25 }, { "id": "rootjaw-grouper", "weight": 2, "activeOnly": true } ] },
+		{ "name": "Bellwater Sound", "fish": [
+			{ "id": "bluefin-tuna", "weight": 30 }, { "id": "bell-bream", "weight": 35 }, { "id": "snapper", "weight": 25 }, { "id": "bronze-sturgeon", "weight": 2, "activeOnly": true } ] },
+		{ "name": "The Ashen Isles", "fish": [
+			{ "id": "cinder-cod", "weight": 35 }, { "id": "ash-ray", "weight": 30 }, { "id": "bell-bream", "weight": 25 }, { "id": "ember-eel", "weight": 2, "activeOnly": true } ] },
+		{ "name": "Stormbreak", "fish": [
+			{ "id": "storm-barracuda", "weight": 35 }, { "id": "gale-wahoo", "weight": 30 }, { "id": "cinder-cod", "weight": 25 }, { "id": "thunderfin-marlin", "weight": 2, "activeOnly": true } ] },
+		{ "name": "The Rimeshelf", "fish": [
+			{ "id": "ice-char", "weight": 35 }, { "id": "frost-halibut", "weight": 30 }, { "id": "storm-barracuda", "weight": 25 }, { "id": "rimejaw-pike", "weight": 2, "activeOnly": true } ] },
+		{ "name": "Bonewater", "fish": [
+			{ "id": "pale-grouper", "weight": 35 }, { "id": "ghost-hake", "weight": 30 }, { "id": "ice-char", "weight": 25 }, { "id": "gravetooth-shark", "weight": 2, "activeOnly": true } ] },
+		{ "name": "The Drowned Reach", "fish": [
+			{ "id": "drowned-catfish", "weight": 35 }, { "id": "mire-eel", "weight": 30 }, { "id": "ghost-hake", "weight": 25 }, { "id": "fenlord-gar", "weight": 2, "activeOnly": true } ] },
+		{ "name": "The Pearl Deeps", "fish": [
+			{ "id": "pearl-wrasse", "weight": 35 }, { "id": "coral-dorado", "weight": 30 }, { "id": "drowned-catfish", "weight": 25 }, { "id": "moonpearl-ray", "weight": 2, "activeOnly": true } ] },
+		{ "name": "The Saltcrown Reach", "fish": [
+			{ "id": "crown-tarpon", "weight": 35 }, { "id": "salt-swordfish", "weight": 30 }, { "id": "pearl-wrasse", "weight": 25 }, { "id": "sovereign-sailfish", "weight": 2, "activeOnly": true } ] }
+	],
+	"oceans": [
+		{ "name": "The Lamplit Main", "at": [29.2, 30.6], "fish": [ { "id": "flying-fish", "weight": 12 } ] },
+		{ "name": "The Cinder Gulf", "at": [24.2, 25.4], "fish": [ { "id": "smoke-mullet", "weight": 12 } ] },
+		{ "name": "The Howling Ocean", "at": [12.6, 5.8], "fish": [ { "id": "howling-herring", "weight": 12 } ] },
+		{ "name": "The Widows' Ocean", "at": [42.0, 14.4], "fish": [ { "id": "widow-sole", "weight": 12 } ] },
+		{ "name": "The Nameless Deep", "at": [41.6, 32.8], "fish": [ { "id": "nameless-angler", "weight": 12 } ] },
+		{ "name": "The Sovereign Main", "at": [56.2, 26.0], "fish": [ { "id": "royal-bonito", "weight": 12 } ] }
+	]
+}
